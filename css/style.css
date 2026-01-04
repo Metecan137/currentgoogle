@@ -1,0 +1,89 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Sayfanın boyunu en az ekran boyu kadar yapar */
+    margin: 0;
+}
+
+main {
+    margin-top: 15%;
+    margin-bottom: 20%;
+    display: flex;
+    flex-direction: column; /* İçerikleri (logo, form) alt alta dizer */
+    justify-content: center; /* DİKEYDE tam ortalar */
+    align-items: center;    /* YATAYDA tam ortalar */
+}
+
+.left-right-align {
+    display: flex;                  /* İçindeki iki nav'ı yan yana getirir */
+    justify-content: space-between; /* Birini en sola, diğerini en sağa iter */
+    align-items: center;
+}
+
+.figure { /*Figure divini sayfada yatayda ortalar*/
+    width: 15%;
+    margin: auto auto 1em auto; /*üst sağ alt sol*/
+
+    /* Resmi Divin İçinde Ortalamayı sağlayan kısım: */
+    display: flex;         
+    justify-content: center; /* Yatayda ortalar */
+    align-items: center;     /* Dikeyde ortalar */
+}
+
+.align-center { /* Itemları sayfada yatayda ortalar */
+    display: flex;         
+    justify-content: center; /* Yatayda ortalar */
+}
+
+nav ul { /* Itemları sola hizalar */
+    display: flex;
+    list-style: none; /* Madde işaretlerini kaldırır */
+    gap: 15px; /* Itemlar arasına boşluk ekler */
+    margin: 0;
+    padding: 0; /* Taşmayı önleyen en önemli satır */
+    align-items: center;
+    
+}
+a{
+    text-decoration: none;
+}
+
+input[type="text"] { /* Arama çubuğu stili */
+    width: 480px;
+    height: 30px;
+    border-radius: 20px;
+    border: 0px;
+}
+input[type="text"]:hover {
+    background-color: rgba(228, 228, 230, 0.28) ;
+}
+.search-container { /* Arama çubuğu ve ikonunu kapsayan div */
+    display: flex;
+    border: 1px solid rgba(223,225,229,1);
+    border-radius: 20px;
+}
+.search-container:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    border-color: rgba(223,225,229,0);
+    border-radius: 20px;
+    background-color: #dfe1e5;
+}
+.marginandgap-10 { /* Butonlar arasına boşluk ve üstten boşluk ekler */
+    margin: 10px;
+    gap: 10px;
+}
+.buttonsstyle { /* Buton stili */
+    width: 130px;
+    height: 35px;
+    background-color: #f2f2f2;
+    border: 1px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial;
+    color: #5f6368;
+}
+
+footer {
+    width: 100%;
+    background-color: #f2f2f2;
+}
